@@ -9,15 +9,13 @@
 # Contact: core@pik-potsdam.de
 # License: BSD 2-clause license
 
-from networkx import Graph
+from networkx import DiGraph, Graph
 
 # only used in this component, not in others:
 from pycopancore.model_components import abstract
 from pycopancore.private._simple_expressions import unknown
 
 from .. import interface as I
-
-from networkx import Graph, DiGraph
 
 class Culture (I.Culture, abstract.Culture):
     """Culture process taxon mixin implementation class."""

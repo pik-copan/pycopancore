@@ -9,6 +9,8 @@
 # Contact: core@pik-potsdam.de
 # License: BSD 2-clause license
 
+import networkx
+
 # only used in this component, not in others
 from pycopancore.model_components import abstract
 # from .... import master_data_model as D

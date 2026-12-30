@@ -33,7 +33,7 @@ dependencies = [
     "numpy>=1.11.0",
     "scipy>=0.17.0",
     "sympy>=1.0",
-    "python-louvain>=0.9",
+    "networkx>=2.0",
     "profilehooks",
     "numba",
 ]
